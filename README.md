@@ -1,1 +1,1 @@
-# Hostle_management
+# Hostel_management
